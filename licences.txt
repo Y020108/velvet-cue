@@ -1,0 +1,127 @@
+THE VELVET CUE
+
+A 3D billiard hall in the browser. Everything below is free and allows use in a published game.
+
+PEOPLE AND THEIR MOVEMENT
+Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft Corporation, MIT licence (text below).
+https://github.com/microsoft/Microsoft-Rocketbox
+Changed for this game: clothes recoloured, geometry refined, clips cut.
+
+FURNITURE AND SURFACES
+Poly Haven, CC0 1.0 (public domain), https://polyhaven.com
+  ArmChair_01, by Kirill Sannikov, https://polyhaven.com/a/ArmChair_01
+  Chandelier_01, by Kirill Sannikov, https://polyhaven.com/a/Chandelier_01
+  ClassicConsole_01, by Kirill Sannikov, https://polyhaven.com/a/ClassicConsole_01
+  GreenChair_01, by Kirill Sannikov, https://polyhaven.com/a/GreenChair_01
+  bar_chair_round_01, by Dairon Sanchez, https://polyhaven.com/a/bar_chair_round_01
+  book_encyclopedia_set_01, by John Malcolm, https://polyhaven.com/a/book_encyclopedia_set_01
+  brass_candleholders, by Tina, https://polyhaven.com/a/brass_candleholders
+  brass_vase_02, by Rico Cilliers, https://polyhaven.com/a/brass_vase_02
+  brown_leather, by Rob Tuytel, https://polyhaven.com/a/brown_leather
+  caban, by colormass, Rico Cilliers, https://polyhaven.com/a/caban
+  dirty_carpet, by Rohit Seervi, https://polyhaven.com/a/dirty_carpet
+  fancy_picture_frame_01, by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/fancy_picture_frame_01
+  fancy_picture_frame_02, by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/fancy_picture_frame_02
+  floral_jacquard, by colormass, Rico Cilliers, https://polyhaven.com/a/floral_jacquard
+  gothic_coffee_table, by Ulan Cabanilla, https://polyhaven.com/a/gothic_coffee_table
+  hanging_picture_frame_03, by James Ray Cock, https://polyhaven.com/a/hanging_picture_frame_03
+  herringbone_parquet, by Jenelle van Heerden, Sergej Majboroda, https://polyhaven.com/a/herringbone_parquet
+  leather_red_02, by Rob Tuytel, https://polyhaven.com/a/leather_red_02
+  lythwood_lounge, by Greg Zaal, https://polyhaven.com/a/lythwood_lounge
+  mantel_clock_01, by Yann Kervran, Rico Cilliers, https://polyhaven.com/a/mantel_clock_01
+  marble_01, by Rob Tuytel, https://polyhaven.com/a/marble_01
+  marble_bust_01, by Rico Cilliers, https://polyhaven.com/a/marble_bust_01
+  medieval_red_brick, by Rob Tuytel, https://polyhaven.com/a/medieval_red_brick
+  ornate_mirror_01, by James Ray Cock, https://polyhaven.com/a/ornate_mirror_01
+  plastered_wall_04, by Rob Tuytel, https://polyhaven.com/a/plastered_wall_04
+  poly_wool_herringbone, by colormass, Rico Cilliers, https://polyhaven.com/a/poly_wool_herringbone
+  quatrefoil_jacquard_fabric, by colormass, Rico Cilliers, https://polyhaven.com/a/quatrefoil_jacquard_fabric
+  rosewood_veneer1, by Jenelle van Heerden, https://polyhaven.com/a/rosewood_veneer1
+  round_wooden_table_01, by Ulan Cabanilla, https://polyhaven.com/a/round_wooden_table_01
+  sapele_veneer, by Jenelle van Heerden, https://polyhaven.com/a/sapele_veneer
+  side_table_tall_01, by James Ray Cock, https://polyhaven.com/a/side_table_tall_01
+  sofa_02, by Kirill Sannikov, https://polyhaven.com/a/sofa_02
+  sofa_03, by Fran Calvente, https://polyhaven.com/a/sofa_03
+  vintage_grandfather_clock_01, by Yann Kervran, James Ray Cock, https://polyhaven.com/a/vintage_grandfather_clock_01
+  walnut_veneer, by Jenelle van Heerden, https://polyhaven.com/a/walnut_veneer
+
+CODE
+three.js, Copyright (c) 2010-2026 three.js authors, MIT licence (text below), https://github.com/mrdoob/three.js
+meshoptimizer decoder, Copyright (c) 2016-2026 Arseny Kapoulkine, MIT licence (text below), https://github.com/zeux/meshoptimizer
+
+The hall, the tables, the balls, the sounds and the game itself were made for The Velvet Cue.
+
+----------------------------------------------------------------------
+MICROSOFT ROCKETBOX
+
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+----------------------------------------------------------------------
+THREE.JS
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+----------------------------------------------------------------------
+MESHOPTIMIZER
+
+MIT License
+
+Copyright (c) 2016-2026 Arseny Kapoulkine
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
